@@ -1,0 +1,638 @@
+[
+  {
+    "id": 1,
+    "group": "1º-SMR-M",
+    "hours": 7,
+    "module": "M Redes Locales"
+  },
+  {
+    "id": 2,
+    "group": "1º-SMR-T1",
+    "hours": 7,
+    "module": "T Redes Locales"
+  },
+  {
+    "id": 3,
+    "group": "1º-SMR-SM",
+    "hours": 6,
+    "module": "SM Redes Locales"
+  },
+  {
+    "id": 4,
+    "group": "1º-SMR-T2",
+    "hours": 7,
+    "module": "T Redes Locales"
+  },
+  {
+    "id": 5,
+    "group": "2º-SMR-M",
+    "hours": 4,
+    "module": "M Seguridad Informática"
+  },
+  {
+    "id": 6,
+    "group": "2º-SMR-M",
+    "hours": 7,
+    "module": "M Servicios en Red"
+  },
+  {
+    "id": 7,
+    "group": "2º-SMR-M",
+    "hours": 3,
+    "module": "T Aplicaciones Web-"
+  },
+  {
+    "id": 8,
+    "group": "2º-SMR-M",
+    "hours": 3,
+    "module": "M Módulo optativo"
+  },
+  {
+    "id": 9,
+    "group": "2º-SMR-M",
+    "hours": 2,
+    "module": "M Proyecto intermodular"
+  },
+  {
+    "id": 10,
+    "group": "2º-SMR-M",
+    "hours": 1,
+    "module": "M Digitalización"
+  },
+  {
+    "id": 11,
+    "group": "2º-SMR-T1",
+    "hours": 4,
+    "module": "T Seguridad Informática"
+  },
+  {
+    "id": 12,
+    "group": "2º-SMR-T1",
+    "hours": 7,
+    "module": "T Servicios en Red"
+  },
+  {
+    "id": 13,
+    "group": "2º-SMR-T1",
+    "hours": 3,
+    "module": "T Aplicaciones Web-"
+  },
+  {
+    "id": 14,
+    "group": "2º-SMR-T1",
+    "hours": 3,
+    "module": "M Módulo optativo"
+  },
+  {
+    "id": 15,
+    "group": "2º-SMR-SM",
+    "hours": 3,
+    "module": "SM Seguridad Informática"
+  },
+  {
+    "id": 16,
+    "group": "2º-SMR-SM",
+    "hours": 6,
+    "module": "SM Servicios en Red"
+  },
+  {
+    "id": 17,
+    "group": "2º-SMR-SM",
+    "hours": 2,
+    "module": "SM Aplicaciones Web"
+  },
+  {
+    "id": 18,
+    "group": "2º-SMR-SM",
+    "hours": 2,
+    "module": "M Módulo optativo"
+  },
+  {
+    "id": 19,
+    "group": "2º-SMR-SM",
+    "hours": 2,
+    "module": "M Proyecto intermodular"
+  },
+  {
+    "id": 20,
+    "group": "2º-SMR-SM",
+    "hours": 1,
+    "module": "M Digitalización"
+  },
+  {
+    "id": 21,
+    "group": "2º-SMR-T2",
+    "hours": 4,
+    "module": "T Seguridad Informática"
+  },
+  {
+    "id": 22,
+    "group": "2º-SMR-T2",
+    "hours": 7,
+    "module": "T Servicios en Red"
+  },
+  {
+    "id": 23,
+    "group": "2º-SMR-T2",
+    "hours": 3,
+    "module": "T Aplicaciones Web"
+  },
+  {
+    "id": 24,
+    "group": "2º-SMR-T2",
+    "hours": 3,
+    "module": "M Módulo optativo"
+  },
+  {
+    "id": 25,
+    "group": "2ºASIR-SM / 2º DAW-SM / 2º DAM SM",
+    "hours": 3,
+    "module": "SM Módulo optativo ASIR-DAW-DAM"
+  },
+  {
+    "id": 26,
+    "group": "1º-ASIR-M",
+    "hours": 6,
+    "module": "M Planif. y Adm de Redes"
+  },
+  {
+    "id": 27,
+    "group": "1º-ASIR-M",
+    "hours": 5,
+    "module": "M Gestión de Bases de Datos"
+  },
+  {
+    "id": 28,
+    "group": "1º-ASIR-M",
+    "hours": 3,
+    "module": "M L.Marcas y Sists de Gestión de inf"
+  },
+  {
+    "id": 29,
+    "group": "1º-ASIR-M",
+    "hours": 1,
+    "module": "M Proyecto intermodular"
+  },
+  {
+    "id": 30,
+    "group": "1º-ASIR-M",
+    "hours": 5,
+    "module": "M Programación I"
+  },
+  {
+    "id": 31,
+    "group": "CIBERSEGURIDAD",
+    "hours": 4,
+    "module": "T Incidentes de ciberseguridad"
+  },
+  {
+    "id": 32,
+    "group": "CIBERSEGURIDAD",
+    "hours": 4,
+    "module": "T Hacking ético"
+  },
+  {
+    "id": 33,
+    "group": "CIBERSEGURIDAD",
+    "hours": 1,
+    "module": "T Normativa de ciberseguridad"
+  },
+  {
+    "id": 34,
+    "group": "1º-ASIR-SM",
+    "hours": 5,
+    "module": "SM Planif. y Adm de Redes"
+  },
+  {
+    "id": 35,
+    "group": "1º-ASIR-SM",
+    "hours": 5,
+    "module": "SM Gestión de Bases de Datos"
+  },
+  {
+    "id": 36,
+    "group": "1º-ASIR-SM",
+    "hours": 2,
+    "module": "SM L.Marcas y Sists de Gestión de inf"
+  },
+  {
+    "id": 37,
+    "group": "1º-ASIR-SM",
+    "hours": 1,
+    "module": "M Proyecto intermodular"
+  },
+  {
+    "id": 38,
+    "group": "2º-ASIR-M",
+    "hours": 5,
+    "module": "M Servicios de Red e Internet"
+  },
+  {
+    "id": 39,
+    "group": "2º-ASIR-M",
+    "hours": 4,
+    "module": "M Implantación de Aplicaciones web"
+  },
+  {
+    "id": 40,
+    "group": "2º-ASIR-M",
+    "hours": 2,
+    "module": "M Adm Sgbd"
+  },
+  {
+    "id": 41,
+    "group": "2º-ASIR-M",
+    "hours": 4,
+    "module": "M Seguridad y Alta Disponibilidad"
+  },
+  {
+    "id": 42,
+    "group": "2º-ASIR-M",
+    "hours": 3,
+    "module": "M Proyecto intermodular"
+  },
+  {
+    "id": 43,
+    "group": "2º-ASIR-M",
+    "hours": 4,
+    "module": "M Programación II"
+  },
+  {
+    "id": 44,
+    "group": "2º-ASIR-SM",
+    "hours": 5,
+    "module": "SM Servicios de Red e Internet"
+  },
+  {
+    "id": 45,
+    "group": "2º-ASIR-SM",
+    "hours": 4,
+    "module": "SM Implantación de Aplicaciones web"
+  },
+  {
+    "id": 46,
+    "group": "2º-ASIR-SM",
+    "hours": 2,
+    "module": "SM Adm Sgbd"
+  },
+  {
+    "id": 47,
+    "group": "2º-ASIR-SM",
+    "hours": 3,
+    "module": "SM Seguridad y Alta Disponibilidad"
+  },
+  {
+    "id": 48,
+    "group": "2º-ASIR-SM",
+    "hours": 2,
+    "module": "Proyecto intermodular"
+  },
+  {
+    "id": 49,
+    "group": "1º-DAW-M",
+    "hours": 5,
+    "module": "M Bases de Datos"
+  },
+  {
+    "id": 50,
+    "group": "1º-DAW-M",
+    "hours": 8,
+    "module": "M Programación"
+  },
+  {
+    "id": 51,
+    "group": "1º-DAW-M",
+    "hours": 3,
+    "module": "M L.Marcas y Sists de Gestión de inf"
+  },
+  {
+    "id": 52,
+    "group": "1º-DAW-M",
+    "hours": 3,
+    "module": "M Entornos de desarrollo"
+  },
+  {
+    "id": 53,
+    "group": "1º-DAW-M",
+    "hours": 1,
+    "module": "M Proyecto intermodular"
+  },
+  {
+    "id": 54,
+    "group": "1º-DAM-T",
+    "hours": 5,
+    "module": "T Bases de Datos"
+  },
+  {
+    "id": 55,
+    "group": "1º-DAM-T",
+    "hours": 8,
+    "module": "T Programación"
+  },
+  {
+    "id": 56,
+    "group": "1º-DAM-T",
+    "hours": 3,
+    "module": "T L.Marcas y Sists de Gestión de inf"
+  },
+  {
+    "id": 57,
+    "group": "1º-DAM-T",
+    "hours": 3,
+    "module": "T Entornos de desarrollo"
+  },
+  {
+    "id": 58,
+    "group": "1º-DAM-T",
+    "hours": 1,
+    "module": "T Proyecto intermodular"
+  },
+  {
+    "id": 59,
+    "group": "1º-DAW-SM",
+    "hours": 5,
+    "module": "SM Bases de Datos"
+  },
+  {
+    "id": 60,
+    "group": "1º-DAW-SM",
+    "hours": 7,
+    "module": "SM Programación"
+  },
+  {
+    "id": 61,
+    "group": "1º-DAW-SM",
+    "hours": 2,
+    "module": "SM L.Marcas y Sists de Gestión de inf"
+  },
+  {
+    "id": 62,
+    "group": "1º-DAW-SM",
+    "hours": 2,
+    "module": "SM Entornos de desarrollo"
+  },
+  {
+    "id": 63,
+    "group": "1º-DAW-SM",
+    "hours": 1,
+    "module": "SM Proyecto intermodular"
+  },
+  {
+    "id": 64,
+    "group": "1º-DAM-SM",
+    "hours": 5,
+    "module": "SM Bases de Datos"
+  },
+  {
+    "id": 65,
+    "group": "1º-DAM-SM",
+    "hours": 7,
+    "module": "SM Programación"
+  },
+  {
+    "id": 66,
+    "group": "1º-DAM-SM",
+    "hours": 2,
+    "module": "SM L.Marcas y Sists de Gestión de inf"
+  },
+  {
+    "id": 67,
+    "group": "1º-DAM-SM",
+    "hours": 2,
+    "module": "SM Entornos de desarrollo"
+  },
+  {
+    "id": 68,
+    "group": "1º-DAM-SM",
+    "hours": 1,
+    "module": "SM Proyecto intermodular"
+  },
+  {
+    "id": 69,
+    "group": "2º-DAW-M",
+    "hours": 6,
+    "module": "M Desarrollo web en entorno serv"
+  },
+  {
+    "id": 70,
+    "group": "2º-DAW-M",
+    "hours": 3,
+    "module": "M Despliegue de aplicaciones web"
+  },
+  {
+    "id": 71,
+    "group": "2º-DAW-M",
+    "hours": 3,
+    "module": "M Proyecto intermodular"
+  },
+  {
+    "id": 72,
+    "group": "2º-DAW-M",
+    "hours": 1,
+    "module": "M Digitalización"
+  },
+  {
+    "id": 73,
+    "group": "2º-DAW-SM",
+    "hours": 6,
+    "module": "SM Desarrollo web entorno serv"
+  },
+  {
+    "id": 74,
+    "group": "2º-DAW-SM",
+    "hours": 2,
+    "module": "SM Despliegue aplicaciones web"
+  },
+  {
+    "id": 75,
+    "group": "2º-DAW-SM",
+    "hours": 2,
+    "module": "SM Proyecto intermodular"
+  },
+  {
+    "id": 76,
+    "group": "2º-DAW-SM",
+    "hours": 1,
+    "module": "SM Digitalización"
+  },
+  {
+    "id": 77,
+    "group": "2º-DAM-T",
+    "hours": 4,
+    "module": "T Acceso a datos"
+  },
+  {
+    "id": 78,
+    "group": "2º-DAM-T",
+    "hours": 4,
+    "module": "T Prog. Multimedia y disp. móvs"
+  },
+  {
+    "id": 79,
+    "group": "2º-DAM-T",
+    "hours": 2,
+    "module": "T Prog. Servicios y procesos"
+  },
+  {
+    "id": 80,
+    "group": "2º-DAM-T",
+    "hours": 3,
+    "module": "T Proyecto intermodular"
+  },
+  {
+    "id": 81,
+    "group": "2º-DAM-T",
+    "hours": 3,
+    "module": "T Módulo optativo"
+  },
+  {
+    "id": 82,
+    "group": "2º-DAM-SM",
+    "hours": 4,
+    "module": "SM Acceso a datos"
+  },
+  {
+    "id": 83,
+    "group": "2º-DAM-SM",
+    "hours": 4,
+    "module": "SM Prog. Multimedia y disp. móvs"
+  },
+  {
+    "id": 84,
+    "group": "2º-DAM-SM",
+    "hours": 2,
+    "module": "SM Prog. Servicios y procesos"
+  },
+  {
+    "id": 85,
+    "group": "1º ESO",
+    "hours": 2,
+    "module": "1º ESO - GRUPO A - 2H"
+  },
+  {
+    "id": 86,
+    "group": "1º ESO",
+    "hours": 2,
+    "module": "1º ESO - GRUPO B - 2H"
+  },
+  {
+    "id": 87,
+    "group": "1º ESO",
+    "hours": 2,
+    "module": "1º ESO - GRUPO C - 2H"
+  },
+  {
+    "id": 88,
+    "group": "1º ESO",
+    "hours": 2,
+    "module": "1º ESO - GRUPO D - 2H"
+  },
+  {
+    "id": 89,
+    "group": "1º ESO",
+    "hours": 1,
+    "module": "1º ESO - GRUPO AE - 1H"
+  },
+  {
+    "id": 90,
+    "group": "3º ESO",
+    "hours": 2,
+    "module": "3º ESO - GRUPO A - 2H"
+  },
+  {
+    "id": 91,
+    "group": "3º ESO",
+    "hours": 2,
+    "module": "3º ESO - GRUPO B - 2H"
+  },
+  {
+    "id": 92,
+    "group": "3º ESO",
+    "hours": 2,
+    "module": "3º ESO - GRUPO C - 2H"
+  },
+  {
+    "id": 93,
+    "group": "3º ESO",
+    "hours": 2,
+    "module": "3º ESO - GRUPO D - 2H"
+  },
+  {
+    "id": 94,
+    "group": "1º BACH",
+    "hours": 4,
+    "module": "1º BAT - GRUPO A - 4H"
+  },
+  {
+    "id": 95,
+    "group": "1º BACH",
+    "hours": 4,
+    "module": "1º BAT - GRUPO B - 4H"
+  },
+  {
+    "id": 96,
+    "group": "2º BACH",
+    "hours": 4,
+    "module": "2º BAT - GRUPO A - 4H"
+  },
+  {
+    "id": 97,
+    "group": "4º ESO",
+    "hours": 3,
+    "module": "4º ESO - GRUPO A - 3H"
+  },
+  {
+    "id": 98,
+    "group": "4º ESO",
+    "hours": 3,
+    "module": "4º ESO - GRUPO B - 3H"
+  },
+  {
+    "id": 99,
+    "group": "4º ESO",
+    "hours": 3,
+    "module": "4º ESO - GRUPO C - 3H"
+  },
+  {
+    "id": 100,
+    "group": "4º ESO",
+    "hours": 3,
+    "module": "4º ESO - GRUPO D - 3H"
+  },
+  {
+    "id": 101,
+    "group": "2º ESO",
+    "hours": 2,
+    "module": "2º ESO - GRUPO A - 2H"
+  },
+  {
+    "id": 102,
+    "group": "2º ESO",
+    "hours": 2,
+    "module": "2º ESO - GRUPO B - 2H"
+  },
+  {
+    "id": 103,
+    "group": "2º ESO",
+    "hours": 2,
+    "module": "2º ESO - GRUPO C - 2H"
+  },
+  {
+    "id": 104,
+    "group": "2º ESO",
+    "hours": 2,
+    "module": "2º ESO - GRUPO D - 2H"
+  },
+  {
+    "id": 105,
+    "group": "2º ESO",
+    "hours": 1,
+    "module": "2º ESO - GRUPO AE - 1H"
+  },
+  {
+    "id": 106,
+    "group": "PAC",
+    "hours": 2,
+    "module": "PAC 1 + 1"
+  }
+]
